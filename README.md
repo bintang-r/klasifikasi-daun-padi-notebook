@@ -23,6 +23,6 @@ Setelah notebook selesai dijalankan, folder `GDRIVE_OUTPUT_DIR` akan berisi:
 - `rust_desktop_bundle.zip` *(paket siap pindah ke aplikasi desktop Rust)* yang berisi:
   - `mobilenetv2_features.onnx` — Model MobileNetV2 Feature Extractor (`224×224 → 1.280 fitur`) terverifikasi ONNX Runtime.
   - `naive_bayes_model.json` — Bobot pipeline terbaik (`StandardScaler`, `PCA` bila terpilih, `GaussianNB`), parameter kalibrasi keparahan **HSV**, serta sampel verifikasi paritas 1:1.
-  - `evaluation_report.json` — Seluruh angka metrik, perbandingan model, Confusion Matrix, kurva ROC, slice analysis (`tajam` vs `soft`), dan scatter PCA 2D untuk dashboard grafik di aplikasi desktop.
+  - `evaluation_report.json` — Seluruh angka metrik, perbandingan model, Confusion Matrix, kurva ROC, dan scatter PCA 2D untuk dashboard grafik di aplikasi desktop.
 - `plots/` — Grafik PNG resolusi tinggi (`01` s.d. `06`) untuk kebutuhan laporan.
 - `features_mobilenetv2_<skema>.npz` — Cache matriks fitur 1.280 dimensi agar eksperimen ulang tidak perlu mengekstrak citra dari awal.
