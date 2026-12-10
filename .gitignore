@@ -1,0 +1,11 @@
+.ipynb_checkpoints/
+__pycache__/
+*.pyc
+*.npz
+*.onnx
+*.zip
+_extracted_dataset/
+output_*/
+plots/
+.DS_Store
+Thumbs.db
